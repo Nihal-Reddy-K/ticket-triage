@@ -1,0 +1,13 @@
+ticket_id,subject,body
+T-001,Duplicate charge,"I was charged twice for my monthly subscription. Please review the duplicate charge."
+T-002,Checkout crash,"The checkout page crashes every time I click the Pay button."
+T-003,Login issue,"I cannot log in because the password reset link keeps saying expired."
+T-004,Order delayed,"Where is my parcel? Carrier tracking has not changed for three days."
+T-005,Possible account takeover,"Someone changed my email without permission and made purchases I did not authorize."
+T-006,Phone number update,"How do I update the phone number on my profile?"
+T-007,Refund pending,"I returned the item ten days ago and my refund has still not arrived."
+T-008,Great support,"Just wanted to say the support team was excellent, thank you!"
+T-009,Payment failed,"My card payment keeps failing at renewal even though my bank says there is no hold."
+T-010,Feature suggestion,"It would be awesome to have a dark mode theme in the mobile app."
+T-011,Cancel subscription,"Please cancel my subscription before next month's renewal."
+T-012,Wrong item delivered,"I received the wrong size jacket in my delivered package."

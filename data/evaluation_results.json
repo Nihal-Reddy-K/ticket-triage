@@ -1,0 +1,585 @@
+{
+  "evaluated_at": "2026-12-11 08:32:41 UTC",
+  "dataset_file": "data/evaluation_20.csv",
+  "dataset_version": "evaluation_20_v2.0",
+  "sample_count": 24,
+  "data_leakage_ids": [],
+  "mode": "llm+rules",
+  "model": "gemini-3.5-flash-lite",
+  "source_counts": {
+    "llm+rules": 23,
+    "rules-fallback-after-llm-error": 1
+  },
+  "metrics": {
+    "category_accuracy": 95.83,
+    "priority_accuracy": 100.0,
+    "sentiment_accuracy": 75.0,
+    "team_accuracy": 100.0,
+    "exact_match_accuracy": 70.83
+  },
+  "counts": {
+    "category": {
+      "correct": 23,
+      "total": 24
+    },
+    "priority": {
+      "correct": 24,
+      "total": 24
+    },
+    "sentiment": {
+      "correct": 18,
+      "total": 24
+    },
+    "team": {
+      "correct": 24,
+      "total": 24
+    }
+  },
+  "exact_matches": 17,
+  "category_confusion_matrix": {
+    "labels": [
+      "Billing",
+      "Refund",
+      "Technical Issue",
+      "Account",
+      "Bug Report",
+      "Feature Request",
+      "Delivery",
+      "Cancellation",
+      "Security",
+      "General Inquiry"
+    ],
+    "matrix": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "results": [
+    {
+      "ticket_id": "E01",
+      "source": "llm+rules",
+      "exact_match": true,
+      "predicted": {
+        "category": "Billing",
+        "priority": "P2 - High",
+        "sentiment": "Frustrated",
+        "team": "Billing team"
+      },
+      "expected": {
+        "category": "Billing",
+        "priority": "P2 - High",
+        "sentiment": "Frustrated",
+        "team": "Billing team"
+      }
+    },
+    {
+      "ticket_id": "E02",
+      "source": "llm+rules",
+      "exact_match": false,
+      "predicted": {
+        "category": "Technical Issue",
+        "priority": "P2 - High",
+        "sentiment": "Frustrated",
+        "team": "Technical Support"
+      },
+      "expected": {
+        "category": "Bug Report",
+        "priority": "P2 - High",
+        "sentiment": "Frustrated",
+        "team": "Technical Support"
+      }
+    },
+    {
+      "ticket_id": "E03",
+      "source": "llm+rules",
+      "exact_match": false,
+      "predicted": {
+        "category": "Account",
+        "priority": "P2 - High",
+        "sentiment": "Frustrated",
+        "team": "Account Support"
+      },
+      "expected": {
+        "category": "Account",
+        "priority": "P2 - High",
+        "sentiment": "Urgent",
+        "team": "Account Support"
+      }
+    },
+    {
+      "ticket_id": "E04",
+      "source": "llm+rules",
+      "exact_match": true,
+      "predicted": {
+        "category": "Delivery",
+        "priority": "P3 - Medium",
+        "sentiment": "Neutral",
+        "team": "Logistics"
+      },
+      "expected": {
+        "category": "Delivery",
+        "priority": "P3 - Medium",
+        "sentiment": "Neutral",
+        "team": "Logistics"
+      }
+    },
+    {
+      "ticket_id": "E05",
+      "source": "llm+rules",
+      "exact_match": false,
+      "predicted": {
+        "category": "Security",
+        "priority": "P1 - Critical",
+        "sentiment": "Frustrated",
+        "team": "Trust & Safety"
+      },
+      "expected": {
+        "category": "Security",
+        "priority": "P1 - Critical",
+        "sentiment": "Angry",
+        "team": "Trust & Safety"
+      }
+    },
+    {
+      "ticket_id": "E06",
+      "source": "llm+rules",
+      "exact_match": true,
+      "predicted": {
+        "category": "Refund",
+        "priority": "P2 - High",
+        "sentiment": "Frustrated",
+        "team": "Billing team"
+      },
+      "expected": {
+        "category": "Refund",
+        "priority": "P2 - High",
+        "sentiment": "Frustrated",
+        "team": "Billing team"
+      }
+    },
+    {
+      "ticket_id": "E07",
+      "source": "llm+rules",
+      "exact_match": true,
+      "predicted": {
+        "category": "Account",
+        "priority": "P4 - Low",
+        "sentiment": "Neutral",
+        "team": "Account Support"
+      },
+      "expected": {
+        "category": "Account",
+        "priority": "P4 - Low",
+        "sentiment": "Neutral",
+        "team": "Account Support"
+      }
+    },
+    {
+      "ticket_id": "E08",
+      "source": "llm+rules",
+      "exact_match": true,
+      "predicted": {
+        "category": "General Inquiry",
+        "priority": "P4 - Low",
+        "sentiment": "Positive",
+        "team": "Customer Support"
+      },
+      "expected": {
+        "category": "General Inquiry",
+        "priority": "P4 - Low",
+        "sentiment": "Positive",
+        "team": "Customer Support"
+      }
+    },
+    {
+      "ticket_id": "E09",
+      "source": "llm+rules",
+      "exact_match": true,
+      "predicted": {
+        "category": "Technical Issue",
+        "priority": "P2 - High",
+        "sentiment": "Frustrated",
+        "team": "Technical Support"
+      },
+      "expected": {
+        "category": "Technical Issue",
+        "priority": "P2 - High",
+        "sentiment": "Frustrated",
+        "team": "Technical Support"
+      }
+    },
+    {
+      "ticket_id": "E10",
+      "source": "llm+rules",
+      "exact_match": true,
+      "predicted": {
+        "category": "Billing",
+        "priority": "P4 - Low",
+        "sentiment": "Neutral",
+        "team": "Billing team"
+      },
+      "expected": {
+        "category": "Billing",
+        "priority": "P4 - Low",
+        "sentiment": "Neutral",
+        "team": "Billing team"
+      }
+    },
+    {
+      "ticket_id": "E11",
+      "source": "llm+rules",
+      "exact_match": false,
+      "predicted": {
+        "category": "Security",
+        "priority": "P1 - Critical",
+        "sentiment": "Urgent",
+        "team": "Trust & Safety"
+      },
+      "expected": {
+        "category": "Security",
+        "priority": "P1 - Critical",
+        "sentiment": "Angry",
+        "team": "Trust & Safety"
+      }
+    },
+    {
+      "ticket_id": "E12",
+      "source": "llm+rules",
+      "exact_match": false,
+      "predicted": {
+        "category": "Delivery",
+        "priority": "P3 - Medium",
+        "sentiment": "Neutral",
+        "team": "Logistics"
+      },
+      "expected": {
+        "category": "Delivery",
+        "priority": "P3 - Medium",
+        "sentiment": "Frustrated",
+        "team": "Logistics"
+      }
+    },
+    {
+      "ticket_id": "E13",
+      "source": "llm+rules",
+      "exact_match": true,
+      "predicted": {
+        "category": "Cancellation",
+        "priority": "P3 - Medium",
+        "sentiment": "Neutral",
+        "team": "Billing team"
+      },
+      "expected": {
+        "category": "Cancellation",
+        "priority": "P3 - Medium",
+        "sentiment": "Neutral",
+        "team": "Billing team"
+      }
+    },
+    {
+      "ticket_id": "E14",
+      "source": "llm+rules",
+      "exact_match": true,
+      "predicted": {
+        "category": "Feature Request",
+        "priority": "P4 - Low",
+        "sentiment": "Neutral",
+        "team": "Customer Support"
+      },
+      "expected": {
+        "category": "Feature Request",
+        "priority": "P4 - Low",
+        "sentiment": "Neutral",
+        "team": "Customer Support"
+      }
+    },
+    {
+      "ticket_id": "E15",
+      "source": "llm+rules",
+      "exact_match": true,
+      "predicted": {
+        "category": "Billing",
+        "priority": "P2 - High",
+        "sentiment": "Urgent",
+        "team": "Billing team"
+      },
+      "expected": {
+        "category": "Billing",
+        "priority": "P2 - High",
+        "sentiment": "Urgent",
+        "team": "Billing team"
+      }
+    },
+    {
+      "ticket_id": "E16",
+      "source": "llm+rules",
+      "exact_match": false,
+      "predicted": {
+        "category": "Technical Issue",
+        "priority": "P3 - Medium",
+        "sentiment": "Neutral",
+        "team": "Technical Support"
+      },
+      "expected": {
+        "category": "Technical Issue",
+        "priority": "P3 - Medium",
+        "sentiment": "Frustrated",
+        "team": "Technical Support"
+      }
+    },
+    {
+      "ticket_id": "E17",
+      "source": "llm+rules",
+      "exact_match": true,
+      "predicted": {
+        "category": "Refund",
+        "priority": "P3 - Medium",
+        "sentiment": "Neutral",
+        "team": "Billing team"
+      },
+      "expected": {
+        "category": "Refund",
+        "priority": "P3 - Medium",
+        "sentiment": "Neutral",
+        "team": "Billing team"
+      }
+    },
+    {
+      "ticket_id": "E18",
+      "source": "llm+rules",
+      "exact_match": false,
+      "predicted": {
+        "category": "Delivery",
+        "priority": "P3 - Medium",
+        "sentiment": "Neutral",
+        "team": "Logistics"
+      },
+      "expected": {
+        "category": "Delivery",
+        "priority": "P3 - Medium",
+        "sentiment": "Urgent",
+        "team": "Logistics"
+      }
+    },
+    {
+      "ticket_id": "E19",
+      "source": "rules-fallback-after-llm-error",
+      "exact_match": true,
+      "predicted": {
+        "category": "Account",
+        "priority": "P4 - Low",
+        "sentiment": "Neutral",
+        "team": "Account Support"
+      },
+      "expected": {
+        "category": "Account",
+        "priority": "P4 - Low",
+        "sentiment": "Neutral",
+        "team": "Account Support"
+      }
+    },
+    {
+      "ticket_id": "E20",
+      "source": "llm+rules",
+      "exact_match": true,
+      "predicted": {
+        "category": "Technical Issue",
+        "priority": "P1 - Critical",
+        "sentiment": "Urgent",
+        "team": "Technical Support"
+      },
+      "expected": {
+        "category": "Technical Issue",
+        "priority": "P1 - Critical",
+        "sentiment": "Urgent",
+        "team": "Technical Support"
+      }
+    },
+    {
+      "ticket_id": "E21",
+      "source": "llm+rules",
+      "exact_match": true,
+      "predicted": {
+        "category": "Feature Request",
+        "priority": "P4 - Low",
+        "sentiment": "Positive",
+        "team": "Customer Support"
+      },
+      "expected": {
+        "category": "Feature Request",
+        "priority": "P4 - Low",
+        "sentiment": "Positive",
+        "team": "Customer Support"
+      }
+    },
+    {
+      "ticket_id": "E22",
+      "source": "llm+rules",
+      "exact_match": true,
+      "predicted": {
+        "category": "Security",
+        "priority": "P1 - Critical",
+        "sentiment": "Neutral",
+        "team": "Trust & Safety"
+      },
+      "expected": {
+        "category": "Security",
+        "priority": "P1 - Critical",
+        "sentiment": "Neutral",
+        "team": "Trust & Safety"
+      }
+    },
+    {
+      "ticket_id": "E23",
+      "source": "llm+rules",
+      "exact_match": true,
+      "predicted": {
+        "category": "Cancellation",
+        "priority": "P3 - Medium",
+        "sentiment": "Angry",
+        "team": "Billing team"
+      },
+      "expected": {
+        "category": "Cancellation",
+        "priority": "P3 - Medium",
+        "sentiment": "Angry",
+        "team": "Billing team"
+      }
+    },
+    {
+      "ticket_id": "E24",
+      "source": "llm+rules",
+      "exact_match": true,
+      "predicted": {
+        "category": "Security",
+        "priority": "P1 - Critical",
+        "sentiment": "Urgent",
+        "team": "Trust & Safety"
+      },
+      "expected": {
+        "category": "Security",
+        "priority": "P1 - Critical",
+        "sentiment": "Urgent",
+        "team": "Trust & Safety"
+      }
+    }
+  ]
+}
